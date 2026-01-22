@@ -1,0 +1,32 @@
+{
+    "students": [
+        {
+            "name": "Alex Johnson",
+            "email": "alex@example.com",
+            "skills": [
+                "Python",
+                "Machine Learning",
+                "Data Analysis"
+            ]
+        },
+        {
+            "name": "Sam Rivera",
+            "email": "sam@example.com",
+            "skills": [
+                "JavaScript",
+                "React",
+                "Node.js"
+            ]
+        }
+    ],
+    "teams": [
+        {
+            "name": "Code Crusaders",
+            "project_idea": "AI-powered study assistant",
+            "members": [
+                "Alex Johnson",
+                "Sam Rivera"
+            ]
+        }
+    ]
+}
