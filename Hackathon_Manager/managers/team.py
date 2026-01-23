@@ -22,7 +22,7 @@ class Team:
         self.members = []
     
     # BUG: Missing 'self' as first parameter!
-    def add_member(member_name):
+    def add_member(self, member_name):
         """
         Add a member to the team.
         

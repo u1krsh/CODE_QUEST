@@ -10,7 +10,7 @@ class Student:
     """
     
     # BUG: __int__ instead of __init__ - typo in constructor name!
-    def __int__(self, name, email, skills):
+    def __init__(self, name, email, skills):
         """
         Initialize a new Student.
         
@@ -46,7 +46,7 @@ def validate_email(email):
         bool: True if valid, False otherwise
     """
     # BUG: Logic is reversed! Returns True when '@' is NOT in email
-    if "@" not in email:
+    if "@" in email:
         print("✓ Email is valid!")
         return True
     else:
