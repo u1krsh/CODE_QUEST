@@ -19,7 +19,7 @@ def load_data():
     
     try:
         # BUG: Using 'w' mode instead of 'r' - this wipes the file!
-        with open(DATABASE_FILE, 'w') as f:
+        with open(DATABASE_FILE, 'r') as f:
             data = json.load(f)
             return data
     except json.JSONDecodeError:

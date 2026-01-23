@@ -10,7 +10,7 @@ class Student:
     """
     
     # BUG: __int__ instead of __init__ - typo in constructor name!
-    def __int__(self, name, email, skills):
+    def __init__(self, name, email, skills):
         """
         Initialize a new Student.
         
