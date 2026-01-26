@@ -1,0 +1,30 @@
+{
+    "students": [
+        {
+            "name": "Keith",
+            "email": "keithrocha0606@gmail.com",
+            "skills": [
+                "Python",
+                "C"
+            ]
+        },
+        {
+            "name": "Neil",
+            "email": "neil@gmail.com",
+            "skills": [
+                "Python",
+                "Java"
+            ]
+        }
+    ],
+    "teams": [
+        {
+            "name": "Sparkz",
+            "project_idea": "Hack",
+            "members": [
+                "Keith",
+                "Neil"
+            ]
+        }
+    ]
+}
